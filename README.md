@@ -42,8 +42,8 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/praha2609-alt/RTL-Design-and-Verification.git
-cd RTL-Design-and-Verification
+git clone https://github.com/praha2609-alt/AI-Driven-Component-Burn-In-Anomaly-Detection.git
+cd AI-Driven-Component-Burn-In-Anomaly-Detection
 ```
 
 ### 2. Install Python Dependencies
